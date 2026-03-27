@@ -1,0 +1,5 @@
+{
+  "name": "Vocalize: Voice Message Converter",
+  "description": "Convert your spoken words into professional emails, casual texts, or translated messages using AI.",
+  "requestFramePermissions": ["microphone"]
+}
